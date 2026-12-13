@@ -2,7 +2,7 @@
 
 [查看更新日志](stories/更新日志.md)
 
-**2026-12-04 更新：新增第 75 篇，下载格式见目录。**
+**2026-12-13 更新：新增第 76–81 篇，下载格式见目录。**
 
 [在线阅读样稿：《暗恋两年的高中同学 决定拿下》](stories/%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB/%E6%9A%97%E6%81%8B%E4%B8%A4%E5%B9%B4%E7%9A%84%E9%AB%98%E4%B8%AD%E5%90%8C%E5%AD%A6%20%E5%86%B3%E5%AE%9A%E6%8B%BF%E4%B8%8B.md)
 
@@ -10,11 +10,11 @@
 
 **把原稿传下去。**
 
-这里收录 75 篇贴吧长帖，各篇下载格式见目录。目录保留原帖链接，补录和修订可在完整更新日志中查阅。
+这里收录 81 篇贴吧长帖，各篇下载格式见目录。目录保留原帖链接，补录和修订可在完整更新日志中查阅。
 
 如果你手上有原帖、补档或缺页线索，欢迎在 [Issues](https://github.com/konghenfuxue-cpu/viral-posts-archive/issues) 留下帖子链接和楼层号。
 
-**[直接查看 75 篇下载表](#合集下载)** · [独立目录](stories/README.md) · [贴吧长帖采集插件](tools/singlefile-tieba/README.md)
+**[直接查看 81 篇下载表](#合集下载)** · [独立目录](stories/README.md) · [贴吧长帖采集插件](tools/singlefile-tieba/README.md)
 
 ## 麦穗与羊
 
@@ -119,6 +119,12 @@
 | 73 | [进来听听鼠鼠和初恋的爱情故事](https://tieba.baidu.com/p/9980821818) | [含图 8 页](stories/%E8%BF%9B%E6%9D%A5%E5%90%AC%E5%90%AC%E9%BC%A0%E9%BC%A0%E5%92%8C%E5%88%9D%E6%81%8B%E7%9A%84%E7%88%B1%E6%83%85%E6%95%85%E4%BA%8B.pdf) | 暂停 | 暂停 |
 | 74 | [回忆一下鼠鼠和天龙姑娘的恋爱史](https://tieba.baidu.com/p/8849508056) | [含图 57 页](stories/%E5%9B%9E%E5%BF%86%E4%B8%80%E4%B8%8B%E9%BC%A0%E9%BC%A0%E5%92%8C%E5%A4%A9%E9%BE%99%E5%A7%91%E5%A8%98%E7%9A%84%E6%81%8B%E7%88%B1%E5%8F%B2.pdf) | 暂停 | 暂停 |
 | 75 | [网管](https://tieba.baidu.com/p/702303937) | [含图 23 页](stories/%E7%BD%91%E7%AE%A1.pdf) | 暂停 | 暂停 |
+| 76 | [两情若是久长时，又岂在朝朝暮暮。](https://tieba.baidu.com/p/8244122365) | [含图 55 页](stories/%E4%B8%A4%E6%83%85%E8%8B%A5%E6%98%AF%E4%B9%85%E9%95%BF%E6%97%B6%EF%BC%8C%E5%8F%88%E5%B2%82%E5%9C%A8%E6%9C%9D%E6%9C%9D%E6%9A%AE%E6%9A%AE%E3%80%82.pdf) | 暂停 | 暂停 |
+| 77 | [8u们，向青梅竹马表白捏🤗](https://tieba.baidu.com/p/7962942849) | [含图 105 页](stories/8u%E4%BB%AC%EF%BC%8C%E5%90%91%E9%9D%92%E6%A2%85%E7%AB%B9%E9%A9%AC%E8%A1%A8%E7%99%BD%E6%8D%8F%F0%9F%A4%97.pdf) | 暂停 | 暂停 |
+| 78 | [优质男青年刚分手，看鼠鼠如何趁虚而入，一举拿捏](https://tieba.baidu.com/p/7991986295) | [含图 72 页](stories/%E4%BC%98%E8%B4%A8%E7%94%B7%E9%9D%92%E5%B9%B4%E5%88%9A%E5%88%86%E6%89%8B%EF%BC%8C%E7%9C%8B%E9%BC%A0%E9%BC%A0%E5%A6%82%E4%BD%95%E8%B6%81%E8%99%9A%E8%80%8C%E5%85%A5%EF%BC%8C%E4%B8%80%E4%B8%BE%E6%8B%BF%E6%8D%8F.pdf) | 暂停 | 暂停 |
+| 79 | [今晚出门夜跑撞见初恋了，🐭🐭我的回忆一下子涌上心头，复合教学局](https://tieba.baidu.com/p/8504747289) | [含图 129 页](stories/%E4%BB%8A%E6%99%9A%E5%87%BA%E9%97%A8%E5%A4%9C%E8%B7%91%E6%92%9E%E8%A7%81%E5%88%9D%E6%81%8B%E4%BA%86%EF%BC%8C%F0%9F%90%AD%F0%9F%90%AD%E6%88%91%E7%9A%84%E5%9B%9E%E5%BF%86%E4%B8%80%E4%B8%8B%E5%AD%90%E6%B6%8C%E4%B8%8A%E5%BF%83%E5%A4%B4%EF%BC%8C%E5%A4%8D%E5%90%88%E6%95%99%E5%AD%A6%E5%B1%80.pdf) | 暂停 | 暂停 |
+| 80 | [鼠鼠们看我拿下一起长大的青梅竹马](https://tieba.baidu.com/p/8501697538) | [含图 33 页](stories/%E9%BC%A0%E9%BC%A0%E4%BB%AC%E7%9C%8B%E6%88%91%E6%8B%BF%E4%B8%8B%E4%B8%80%E8%B5%B7%E9%95%BF%E5%A4%A7%E7%9A%84%E9%9D%92%E6%A2%85%E7%AB%B9%E9%A9%AC.pdf) | 暂停 | 暂停 |
+| 81 | [我喜欢了很多年的女孩的爸爸去世了](https://tieba.baidu.com/p/8197040560) | [含图 23 页](stories/%E6%88%91%E5%96%9C%E6%AC%A2%E4%BA%86%E5%BE%88%E5%A4%9A%E5%B9%B4%E7%9A%84%E5%A5%B3%E5%AD%A9%E7%9A%84%E7%88%B8%E7%88%B8%E5%8E%BB%E4%B8%96%E4%BA%86.pdf) | 暂停 | 暂停 |
 
 ## 合集网盘备份
 
